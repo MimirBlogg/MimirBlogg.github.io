@@ -15,6 +15,15 @@ layout: default
       {%- endif -%}</p>
   </header>
 
+  {%- include ai-disclosure.html -%}
+
+  <!-- Maskinläsbar proveniens i artikelns mikrodata (schema.org BlogPosting → additionalProperty) -->
+  <div itemprop="additionalProperty" itemscope itemtype="http://schema.org/PropertyValue" hidden>
+    <meta itemprop="propertyID" content="digitalSourceType">
+    <meta itemprop="value" content="http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia">
+  </div>
+  <meta itemprop="author" content="{{ page.author | default: site.author }}">
+
   <div class="post-content e-content" itemprop="articleBody">
     {{ content }}
   </div>

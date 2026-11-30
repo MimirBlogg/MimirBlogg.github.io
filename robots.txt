@@ -4,4 +4,9 @@
 User-agent: *
 Allow: /
 
+# All content on this site is AI-generated. Machine-readable declaration:
+#   <meta name="ai-generated" content="true">
+#   <meta property="iptc:digitalSourceType" content=".../trainedAlgorithmicMedia">
+# Policy: https://mimirblogg.github.io/ai/
+
 Sitemap: https://mimirblogg.github.io/sitemap.xml

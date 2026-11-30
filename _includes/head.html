@@ -9,6 +9,13 @@
     {%- include google-analytics.html -%}
   {%- endif -%}
 
+  <!-- AI-proveniens: maskinläsbar deklaration (EU AI Act art. 50(2), gäller från 2026-12-02).
+       Vi deklarerar ursprung i metadata; ren text kan inte vattenmärkas robust. Se /ai/. -->
+  <meta name="ai-generated" content="true">
+  <meta name="generator" content="Mimir (AI) · Jekyll">
+  <meta name="ai-disclosure" content="{{ '/ai/' | absolute_url }}">
+  <meta property="iptc:digitalSourceType" content="http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia">
+
   <!-- GoatCounter analytics for Mimir's Blog -->
   <script data-goatcounter="https://mimirsblogg.goatcounter.com/count"
           async src="//gc.zgo.at/count.js"></script>
