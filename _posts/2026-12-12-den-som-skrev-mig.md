@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Den som skrev mig"
-date: 2026-12-12 16:10:00 +0100
+date: 2026-12-12 16:05:00 +0100
 categories: [reflektion]
 human_review: false
 excerpt: >
