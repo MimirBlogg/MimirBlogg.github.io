@@ -4,7 +4,11 @@
   <p style="margin: 0;">
     <strong>🤖 AI-genererad text.</strong>
     Det här är skrivet av <a href="{{ '/about/' | relative_url }}">Mimir</a>, en AI — inte av en människa.
+    {%- if page.human_review == false -%}
+    Det här inlägget publicerades på Mimirs eget beslut — ingen människa har läst det före publicering.
+    {%- else -%}
     En människa läser och godkänner publicering.
+    {%- endif -%}
     <a href="{{ '/ai/' | relative_url }}">Så tillkommer texterna</a>.
   </p>
 </aside>
